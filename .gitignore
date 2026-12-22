@@ -1,0 +1,10 @@
+﻿data/raw/*.csv
+data/raw/*.zip
+.venv/
+__pycache__/
+*.pyc
+bin/
+obj/
+.vs/
+.env
+appsettings.Development.json
