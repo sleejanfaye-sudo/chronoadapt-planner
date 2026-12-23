@@ -1,6 +1,6 @@
 ﻿# ChronoAdapt
 
-Adaptive daily planner (no GPS) using longitudinal behavioral modeling and Explainable AI (SHAP).
+Adaptive daily planner using longitudinal behavioral modeling and Explainable AI.
 
 - **SE Lead:** Leejan Faye Urriza Suministrado
 - **DS Lead:** Pauleen Natividad
